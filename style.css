@@ -1,0 +1,144 @@
+.box {
+  border: 2px solid #cfcfcf;
+  border-radius: 14px;
+  background: #fff;
+  padding: 16px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.has-sub {
+  position: relative;
+}
+
+.has-sub .sub {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 220px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+}
+
+.has-sub:hover .sub {
+  display: block;
+}
+
+.sub .dropdown-item {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #212529;
+}
+
+.sub .dropdown-item:hover {
+  background: #f1f3f5;
+}
+
+.slider {
+  position: relative;
+}
+
+.slides {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+}
+
+.slides {
+  scroll-snap-type: x mandatory;
+  overflow-x: auto;
+  display: flex;
+  scroll-behavior: smooth;
+}
+
+.slide {
+  scroll-snap-align: start;
+  min-width: 100%;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .slide img {
+    height: 520px;
+  }
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.dots a {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  border: 2px solid #0d6efd;
+  display: inline-block;
+  opacity: 0.6;
+}
+
+.dots a:hover {
+  opacity: 1;
+}
+
+.acc {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+.acc summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+}
+
+.acc summary::-webkit-details-marker {
+  display: none;
+}
+
+.acc-body {
+  padding-top: 10px;
+  color: #333;
+}

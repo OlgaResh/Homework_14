@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ДЗ 14.1</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-light">
+    <header class="py-3">
+      <div class="container">
+        <div class="box">
+          <div
+            class="d-flex flex-wrap align-items-center justify-content-between gap-3"
+          >
+            <a class="fw-bold text-decoration-none text-dark fs-4" href="#"
+              >MySite</a
+            >
+            <nav class="menu">
+              <ul class="m-0 p-0 d-flex flex-wrap gap-2">
+                <li><a class="btn btn-outline-primary" href="#">Головна</a></li>
+                <li><a class="btn btn-outline-primary" href="#">Про нас</a></li>
+                <li class="has-sub">
+                  <a class="btn btn-outline-primary" href="#">Послуги ▾</a>
+                  <ul class="sub">
+                    <li><a class="dropdown-item" href="#">Веб-розробка</a></li>
+                    <li><a class="dropdown-item" href="#">UI/UX</a></li>
+                    <li><a class="dropdown-item" href="#">Підтримка</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a class="btn btn-outline-primary" href="#contact"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+            <form class="d-flex gap-2">
+              <input class="form-control" type="search" placeholder="Пошук" />
+              <button class="btn btn-primary" type="button">OK</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="pb-4">
+      <div class="container">
+        <div class="row g-3">
+          <aside class="col-12 col-md-6 col-lg-3">
+            <div class="box h-100">
+              <h2 class="h5 mb-3">LEFT — Слайдер</h2>
+              <div class="slider" id="slide1">
+                <div class="slides">
+                  <div class="slide" id="s1">
+                    <img
+                      src="https://picsum.photos/600/900?random=21"
+                      alt="1"
+                    />
+                    <a href="#s4" class="prev">❮</a>
+                    <a href="#s2" class="next">❯</a>
+                  </div>
+                  <div class="slide" id="s2">
+                    <img
+                      src="https://picsum.photos/600/900?random=22"
+                      alt="2"
+                    />
+                    <a href="#s1" class="prev">❮</a>
+                    <a href="#s3" class="next">❯</a>
+                  </div>
+                  <div class="slide" id="s3">
+                    <img
+                      src="https://picsum.photos/600/900?random=23"
+                      alt="3"
+                    />
+                    <a href="#s2" class="prev">❮</a>
+                    <a href="#s4" class="next">❯</a>
+                  </div>
+                  <div class="slide" id="s4">
+                    <img
+                      src="https://picsum.photos/600/900?random=24"
+                      alt="4"
+                    />
+                    <a href="#s3" class="prev">❮</a>
+                    <a href="#s1" class="next">❯</a>
+                  </div>
+                </div>
+                <div class="dots">
+                  <a href="#s1"></a>
+                  <a href="#s2"></a>
+                  <a href="#s3"></a>
+                  <a href="#s4"></a>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <section class="col-12 col-md-12 col-lg-6">
+            <div class="box h-100">
+              <h1 class="h4 mb-3">MAIN</h1>
+              <div class="mb-4">
+                <details open class="acc">
+                  <summary>Розділ 1</summary>
+                  <div class="acc-body">Текст для першого розділу</div>
+                </details>
+                <details class="acc">
+                  <summary>Розділ 2</summary>
+                  <div class="acc-body">Текст для другого розділу</div>
+                </details>
+                <details class="acc">
+                  <summary>Розділ 3</summary>
+                  <div class="acc-body">Текст для третього розділу</div>
+                </details>
+              </div>
+
+              <h2 id="contact" class="h5 mb-3">Форма</h2>
+              <form class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Імʼя</label>
+                  <input class="form-control" type="text" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Прізвище</label>
+                  <input class="form-control" type="text" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input class="form-control" type="email" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Телефон</label>
+                  <input
+                    class="form-control"
+                    type="tel"
+                    placeholder="+380..."
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Тема</label>
+                  <select class="form-select" required>
+                    <option value="" selected disabled>Оберіть тему</option>
+                    <option>Питання</option>
+                    <option>Пропозиція</option>
+                    <option>Підтримка</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Повідомлення</label>
+                  <textarea class="form-control" rows="4" required></textarea>
+                </div>
+                <div class="col-12 d-flex gap-2">
+                  <button class="btn btn-primary" type="button">
+                    Надіслати
+                  </button>
+                  <button class="btn btn-outline-secondary" type="reset">
+                    Очистити
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <aside class="col-12 col-md-6 col-lg-3">
+            <div class="box h-100">
+              <h2 class="h5 mb-3">RIGHT</h2>
+              <div class="list-group">
+                <a class="list-group-item list-group-item-action" href="#"
+                  >Новини</a
+                >
+                <a class="list-group-item list-group-item-action" href="#"
+                  >Посилання</a
+                >
+                <a class="list-group-item list-group-item-action" href="#"
+                  >Оголошення</a
+                >
+                <a class="list-group-item list-group-item-action" href="#"
+                  >Контакти</a
+                >
+              </div>
+              <div class="mt-3 p-3 bg-body-tertiary rounded-3">
+                <p class="mb-0">Додатковий контент</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="pb-4">
+      <div class="container">
+        <div class="box text-center">
+          <small>© 2026 MySite</small>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
